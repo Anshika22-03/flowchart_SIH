@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Healthcare Flow 3D Animation</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="flow-container">
+    <!-- Nodes -->
+    <div class="node" id="patient" style="top: 300px; left: 50px;">
+      <img src="assets/images/patient.png" alt="Patient"><span>Patient</span>
+    </div>
+    <div class="node" id="ivr" style="top: 150px; left: 300px;">
+      <img src="assets/images/ivr.jpg" alt="IVR"><span>IVR</span>
+    </div>
+    <div class="node" id="internet" style="top: 500px; left: 300px;">
+      <img src="assets/images/online_user.jpg" alt="Internet"><span>Internet User</span>
+    </div>
+    <div class="node" id="asha" style="top: 300px; left: 300px;">
+      <img src="assets/images/asha_worker.png" alt="Asha Worker"><span>Asha Worker</span>
+    </div>
+    <div class="node" id="staff" style="top: 150px; left: 550px;">
+      <img src="assets/images/staff.jpg" alt="Staff"><span>Hospital Staff</span>
+    </div>
+    <div class="node" id="consultant" style="top: 150px; left: 800px;">
+      <img src="assets/images/consultant.jpg" alt="Consultant"><span>Doctor Consultant</span>
+    </div>
+    <div class="node" id="registration" style="top: 500px; left: 550px;">
+      <img src="assets/images/registration.png" alt="Registration"><span>User Registration</span>
+    </div>
+    <div class="node" id="ai" style="top: 500px; left: 800px;">
+      <img src="assets/images/checker.png" alt="Checker"><span>Checker</span>
+    </div>
+    <div class="node" id="checker" style="top: 300px; left: 550px;">
+      <img src="assets/images/checker.png" alt="Symptom Checker"><span>Symptom Checker</span>
+    </div>
+    <div class="node" id="appointment" style="top: 400px; left: 1050px;">
+      <img src="assets/images/appointment.jpg" alt="Appointment"><span>Appointment</span>
+    </div>
+    <div class="node" id="pharmacy" style="top: 150px; left: 1250px;"> <!-- moved more right -->
+      <img src="assets/images/pharmacy.png" alt="Pharmacy"><span>Pharmacy</span>
+    </div>
+    <div class="node" id="hospital" style="top: 300px; left: 1300px;">
+      <img src="assets/images/hospital.png" alt="Hospital"><span>Hospital Visit</span>
+    </div>
+    <div class="node" id="video" style="top: 500px; left: 1300px;">
+      <img src="assets/images/video_call.png" alt="Video Consult"><span>Video Consult</span>
+    </div>
+
+    <!-- Travelers -->
+    <div class="traveler" id="traveler1"><img src="assets/images/patient.png" alt="Traveler"></div>
+    <div class="traveler" id="traveler2"><img src="assets/images/patient.png" alt="Traveler"></div>
+    <div class="traveler" id="traveler3"><img src="assets/images/patient.png" alt="Traveler"></div>
+    <div class="traveler" id="traveler4"><img src="assets/images/patient.png" alt="Traveler"></div>
+    <div class="traveler" id="traveler5"><img src="assets/images/patient.png" alt="Traveler"></div>
+    <div class="traveler" id="traveler6"><img src="assets/images/patient.png" alt="Traveler"></div>
+    <div class="traveler" id="traveler7"><img src="assets/images/patient.png" alt="Traveler"></div>
+
+    <!-- Canvas -->
+    <canvas id="flow-lines"></canvas>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
